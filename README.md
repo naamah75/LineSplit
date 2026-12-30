@@ -1,6 +1,6 @@
 # LineSplit for PixInsight
 
-**0.1.1 · Experimental · Unsigned** — NAAMAH Systems
+**0.2.0 · Experimental · Unsigned** — NAAMAH Systems
 
 LineSplit extracts relative emission maps from linear RGB integrations taken with an ASI585MC Pro and Optolong L-eNhance or L-Synergy filters. The interface is in Italian. The response coefficients are approximate. Do not use the maps for calibrated flux ratios.
 
@@ -11,9 +11,9 @@ LineSplit extracts relative emission maps from linear RGB integrations taken wit
    `https://raw.githubusercontent.com/naamah75/LineSplit/main/updates/`
 
 2. Run Resources → Updates → Check for Updates. If your installation accepts unsigned packages, select LineSplit and apply the update.
-3. Restart PixInsight. Look under Script → Utilities for **LineSplit** and **LineSplit - Apri XISF**.
+3. Restart PixInsight. Look under Script → Utilities for **LineSplit**.
 
-If unsigned updates are unavailable, download the [0.1.1 package](updates/LineSplit-0.1.1.zip), extract it and choose the desired JS file under `src/scripts/LineSplit/` with Execute Script File. Follow your installation's security policy.
+If unsigned updates are unavailable, download the [0.2.0 package](updates/LineSplit-0.2.0.zip), extract it and choose LineSplit.js under `src/scripts/LineSplit/` with Execute Script File. Follow your installation's security policy.
 
 ## Use
 
@@ -25,12 +25,16 @@ Select one or both linear RGB masters after background subtraction. For two inpu
 | L-Synergy | SII, OIII | — |
 | Both | Hα, OIII from L-Synergy, SII | Hβ and OIII from L-eNhance |
 
-Save floating-point XISF files. **Use LineSplit - Apri XISF to reopen them.** Standard opening clipped negative values and samples above one in local tests on build 1727. The helper uses the `no-normalize` format hint. The two OIII maps have independent scales.
+Choose Standard for the main maps, Completa con controlli for all available maps, or Personalizzata to select individual maps. Set the image ID prefix and choose Float32 or Float64. The latter enables double precision in PixelMath.
+
+Drag the triangle to the workspace to store an instance. Check the restored view IDs before applying. Click the square to extract, the document icon for help or the arrows to reset.
+
+Save floating-point XISF files. Use the XISF input hint `no-normalize` when reopening files. Standard opening clipped negative values and samples above one in local tests on build 1727. The two OIII maps have independent scales.
 
 [Guida e limiti in italiano](src/LEGGIMI.md)
 
 ## Development
 
-Run `python build.py` with Python 3.10+ and Node.js available. This runs the numerical tests and builds the unsigned ZIP and XRI catalog. The package adds PixInsight menu directives to the plain JavaScript sources. Run `node test.cjs` from `src` to test only the solver. The Node tests cover 2,000 synthetic vectors and rejection of duplicate columns.
+Run `python build.py` with Python 3.10+ and Node.js available. This runs the numerical tests and builds the unsigned ZIP and XRI catalog. The package adds PixInsight menu directives to the JavaScript source. Run `node test.cjs` from `src` to test only the solver. The Node tests cover 2,000 synthetic vectors and rejection of duplicate columns.
 
-Version 0.1.1 uses native Sizer constructors to fix dialog startup. The extraction code was tested locally in PixInsight 1.9.6 build 1727 on Windows. The unsigned update channel is experimental. No certification for this product is claimed.
+Version 0.2.0 ships only LineSplit. An old installation may retain the separate XISF helper from 0.1.1. The extraction code was tested locally in PixInsight 1.9.6 build 1727 on Windows. The unsigned update channel is experimental. No certification for this product is claimed.

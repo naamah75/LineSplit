@@ -12,3 +12,14 @@ for(let m of [[x.Ha,x.Hb,x.Oa],[x.S,x.Ob]]){
  }
 }
 assert.throws(()=>x.solve([x.Ha,x.Ha]));
+const selected=(a,b,m,c=[])=>Array.from(x.selection(a,b,m,c));
+assert.deepStrictEqual(selected(true,true,0),[true,false,false,true,true]);
+assert.deepStrictEqual(selected(true,false,0),[true,false,true,false,false]);
+assert.deepStrictEqual(selected(false,true,1),[false,false,false,true,true]);
+assert.deepStrictEqual(selected(true,true,1),[true,true,true,true,true]);
+assert.deepStrictEqual(selected(true,false,2,[false,true,false,true,true]),[false,true,false,false,false]);
+const v={id:"A",image:{width:64,height:64}};
+assert(x.problem(v,v,"LS_",[true]));
+assert(x.problem(v,null,"0bad",[true]));
+assert(x.problem(v,null,"OK_",[false]));
+assert.strictEqual(x.problem(v,null,"OK_",[true]),"");

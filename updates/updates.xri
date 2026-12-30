@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <xri version="1.0">
   <platform os="all" arch="noarch" version="1.9.6:1.9.6">
-    <package fileName="LineSplit-0.1.1.zip" sha1="fc0fb03dcb91eab41fb0cfe17c6503e544574ed7" type="script" releaseDate="20261230">
-      <title>LineSplit 0.1.1 (experimental, unsigned)</title>
-      <description>Dual-band line extraction for ASI585MC Pro and an XISF reader preserving out-of-range values. Italian interface.</description>
+    <package fileName="LineSplit-0.2.0.zip" sha1="304395f266ea8e1a93f16ae54aedf88a845d6030" type="script" releaseDate="20261230">
+      <title>LineSplit 0.2.0 (experimental, unsigned)</title>
+      <description>LineSplit only. Native PixInsight dialog, RGB master selection, individual maps and Float32/64 output. Italian interface.</description>
     </package>
   </platform>
 </xri>
