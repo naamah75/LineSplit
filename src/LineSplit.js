@@ -1,4 +1,4 @@
-// LineSplit 0.2.0 | PixInsight PJSR | experimental, relative intensities
+// LineSplit 0.2.1 | PixInsight PJSR | experimental, relative intensities
 // RGB response read approximately from the ASI585MC Pro relative response plot.
 // https://darkclearskies.co.uk/products/zwo-asi-585mc-pro-usb3-0-camera
 // Nominal passbands only. No measured transmission or radiometric calibration.
@@ -89,7 +89,7 @@ function main(){
    }
    views.sort(function(x,y){return x.id<y.id?-1:x.id>y.id?1:0;});
    var d=new Dialog;
-   d.windowTitle="LineSplit 0.2.0";
+   d.windowTitle="LineSplit 0.2.1";
    function layout(vertical,space,margin){
       var s=new Sizer(vertical);s.spacing=space;s.margin=margin||0;return s;
    }

@@ -1,6 +1,6 @@
 # LineSplit for PixInsight
 
-**0.2.0 · Experimental · Unsigned** — NAAMAH Systems
+**0.2.1 · Experimental · Unsigned** — NAAMAH Systems
 
 LineSplit extracts relative emission maps from linear RGB integrations taken with an ASI585MC Pro and Optolong L-eNhance or L-Synergy filters. The interface is in Italian. The response coefficients are approximate. Do not use the maps for calibrated flux ratios.
 
@@ -11,9 +11,9 @@ LineSplit extracts relative emission maps from linear RGB integrations taken wit
    `https://raw.githubusercontent.com/naamah75/LineSplit/main/updates/`
 
 2. Run Resources → Updates → Check for Updates. If your installation accepts unsigned packages, select LineSplit and apply the update.
-3. Restart PixInsight. Look under Script → Utilities for **LineSplit**.
+3. Restart PixInsight. Look under Script → NAAMAH Systems for **LineSplit**.
 
-If unsigned updates are unavailable, download the [0.2.0 package](updates/LineSplit-0.2.0.zip), extract it and choose LineSplit.js under `src/scripts/LineSplit/` with Execute Script File. Follow your installation's security policy.
+If unsigned updates are unavailable, download the [0.2.1 package](updates/LineSplit-0.2.1.zip), extract it and keep the SVG next to LineSplit.js and choose the script under `src/scripts/LineSplit/` with Execute Script File. Follow your installation's security policy.
 
 ## Use
 
@@ -37,4 +37,4 @@ Save floating-point XISF files. Use the XISF input hint `no-normalize` when reop
 
 Run `python build.py` with Python 3.10+ and Node.js available. This runs the numerical tests and builds the unsigned ZIP and XRI catalog. The package adds PixInsight menu directives to the JavaScript source. Run `node test.cjs` from `src` to test only the solver. The Node tests cover 2,000 synthetic vectors and rejection of duplicate columns.
 
-Version 0.2.0 ships only LineSplit. An old installation may retain the separate XISF helper from 0.1.1. The extraction code was tested locally in PixInsight 1.9.6 build 1727 on Windows. The unsigned update channel is experimental. No certification for this product is claimed.
+Version 0.2.1 adds the LineSplit icon and moves the script to NAAMAH Systems. If the former XISF helper from 0.1.1 is still installed, rename only src/scripts/LineSplit/ApriXISF.js to ApriXISF.js.disabled and restart PixInsight. The extraction code was tested locally in PixInsight 1.9.6 build 1727 on Windows. The unsigned update channel is experimental. No certification for this product is claimed.

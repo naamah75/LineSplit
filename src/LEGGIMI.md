@@ -1,9 +1,9 @@
-# LineSplit 0.2.0 per PixInsight
+# LineSplit 0.2.1 per PixInsight
 Prototipo sperimentale per ASI585MC Pro. Dialogo provato in PixInsight 1.9.6 build 1727 su dati sintetici. Il modello della 0.1.1 è stato provato anche su NGC 2175. Purezza spettrale non verificata. Pacchetto sperimentale non firmato.
 
 ## Modifiche e riapertura
 
-Il pacchetto contiene solo LineSplit. Scegli i master tra le immagini RGB aperte. Le dimensioni compaiono accanto a ogni selettore.
+Il pacchetto contiene LineSplit e la sua icona SVG. Apri Script → NAAMAH Systems → LineSplit. Scegli i master tra le immagini RGB aperte. Le dimensioni compaiono accanto a ogni selettore.
 
 - Standard seleziona le mappe principali disponibili.
 - Completa con controlli include tutte le mappe disponibili.
