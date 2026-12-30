@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<xri version="1.0">
+  <platform os="all" arch="noarch" version="1.9.6:1.9.6">
+    <package fileName="LineSplit-0.1.1.zip" sha1="fc0fb03dcb91eab41fb0cfe17c6503e544574ed7" type="script" releaseDate="20261230">
+      <title>LineSplit 0.1.1 (experimental, unsigned)</title>
+      <description>Dual-band line extraction for ASI585MC Pro and an XISF reader preserving out-of-range values. Italian interface.</description>
+    </package>
+  </platform>
+</xri>

@@ -1,0 +1,6 @@
+*.js text eol=lf
+*.cjs text eol=lf
+*.xri binary
+*.zip binary
+*.md text eol=lf
+*.py text eol=lf

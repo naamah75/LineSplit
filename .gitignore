@@ -1,0 +1,9 @@
+*.xisf
+*.fit
+*.fits
+*.xsgn
+*.pem
+*.key
+*.log
+__pycache__/
+staging/
